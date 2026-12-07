@@ -1,0 +1,27 @@
+{
+  "current": "2.0.55",
+  "build": 35,
+  "recent": [
+    {
+      "version": "2.0.55",
+      "build": 35,
+      "dataLevel": 0
+    },
+    {
+      "version": "2.0.54",
+      "build": 34,
+      "dataLevel": 0
+    },
+    {
+      "version": "2.0.51",
+      "build": 31,
+      "dataLevel": 0
+    },
+    {
+      "version": "2.0.50",
+      "build": 30,
+      "dataLevel": 0
+    }
+  ],
+  "withdrawn": []
+}
