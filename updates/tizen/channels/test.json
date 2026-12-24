@@ -1,0 +1,36 @@
+{
+  "current": "2.0.72",
+  "build": 50,
+  "recent": [
+    {
+      "version": "2.0.72",
+      "build": 50,
+      "dataLevel": 1
+    },
+    {
+      "version": "2.0.69",
+      "build": 49,
+      "dataLevel": 1
+    },
+    {
+      "version": "2.0.68",
+      "build": 48,
+      "dataLevel": 1
+    },
+    {
+      "version": "2.0.67",
+      "build": 47,
+      "dataLevel": 1
+    },
+    {
+      "version": "2.0.65",
+      "build": 45,
+      "dataLevel": 0
+    }
+  ],
+  "withdrawn": [],
+  "app": "starkfin-other",
+  "platform": "tizen",
+  "channel": "test",
+  "serial": 1798122443
+}
